@@ -39,7 +39,10 @@
 </p>
 
 <p align="center">
-  <picture><img src="./assets/songbook/duet.webp" width="100%" alt="三格漫画 · 松子敲下最后一行代码，一颗长着翅膀的小星星从电脑里飞出来，和她一起唱起了歌。"></picture><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/songbook/duet-night.webp">
+    <img src="./assets/songbook/duet.webp" width="100%" alt="三格漫画 · 松子敲下最后一行代码，一颗长着翅膀的小星星从电脑里飞出来，和她一起唱起了歌。">
+  </picture><br>
   <picture>
     <source media="(max-width: 540px), (min-width: 768px) and (max-width: 838px)" srcset="./assets/songbook/duet-caption-small.svg">
     <img src="./assets/songbook/duet-caption.svg" alt="我只是写了个点歌插件，怎么还多了一只伴唱？">
