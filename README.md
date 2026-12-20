@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/songbook/nocturne.webp">
-    <img src="./assets/songbook/overture.webp" width="100%" alt="松子 Matsuko_A · 白发红瞳的小恶魔抱着星星乐谱本，蓝色蝴蝶结在湖边随风飘起">
+    <img src="./assets/songbook/overture.webp" width="100%" alt="松子 Matsuko_A · 系着蓝色蝴蝶结的白发小恶魔抱着星星乐谱本，在湖边眨眼比耶">
   </picture>
 </p>
 
