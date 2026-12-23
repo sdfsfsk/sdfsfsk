@@ -52,15 +52,15 @@
 <h3><picture><img src="./assets/songbook/side-b.svg" alt="Side B · 开发手记"></picture></h3>
 
 <p>
-  <a href="https://github.com/SlimeBoyOwO/LingChat/pull/987"><picture>
+  <a href="https://github.com/SlimeBoyOwO/LingChat/pull/114514"><picture>
     <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1000px)" srcset="./assets/songbook/touch-small.svg">
-    <img src="./assets/songbook/touch.svg" alt="LingChat #987 · 戳一下，还是摸摸头？静态立绘也能分清这两种手势了。轻轻抚摸，还会飘出粉色的小粒子。"></picture></a>
+    <img src="./assets/songbook/touch.svg" alt="没有项目 #114514 · 说的道理。"></picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/SlimeBoyOwO/LingChat/pull/972"><picture>
+  <a href="https://github.com/SlimeBoyOwO/LingChat/pull/676767"><picture>
     <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1000px)" srcset="./assets/songbook/memories-small.svg">
-    <img src="./assets/songbook/memories.svg" alt="LingChat #972 · 把回忆夹进手记里。我给好感手记做了个全屏模式。羁绊剧情、剧本和成就，都能在里面翻到。"></picture></a>
+    <img src="./assets/songbook/memories.svg" alt="67676767 #1919 · 袜嗷。"></picture></a>
 </p>
 
 <p align="center">
